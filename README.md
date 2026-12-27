@@ -18,7 +18,9 @@ Install the same version on every PC. Open **Multiplayer → Winsock TCP/IP** an
 
 Once everyone has joined, the host picks a map in **Level List**. The number in parentheses is the player limit. Bots fill spare slots, so two friends on **Two on Two (4)** get two bots.
 
-Choose the same team under **Allies** to play together, or stay **Neutral** for a free-for-all. On islands, enable **Boat House** under **Restrictions** so bots can cross the water.
+On a map with spare slots, the host can check **Humans vs Bots** at the top right of the lobby to put all human players on one team. Clear it for a free-for-all.
+
+On islands, enable **Boat House** under **Restrictions** so bots can cross the water.
 
 <img src="images/island.gif" width="63%" alt="Island with original textures, 4× textures and HD lighting"> <img src="images/detail.gif" width="35.5%" alt="Close-up of the texture and lighting changes">
 
