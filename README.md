@@ -5,8 +5,10 @@
 Play the Steam version with 4× textures, new lighting, shadows, animated water and LAN bots. Requires 64-bit Windows, OpenGL 4.6 and 6 GB of free space.
 
 1. Close the game and run **PopulousHD-Setup.exe**.
-2. Choose your **Populous 3** folder. Click **Install** to download the texture pack (about 2 GB) or **Update** to reuse your existing pack.
+2. Choose your **Populous 3** folder. Click **Install** to download the texture pack (about 2 GB).
 3. Start **D3DPopTB.exe** from the game folder.
+
+If you already have the mod, choose **Update** to reuse your texture pack. Version 1.1.2 fixes a black screen that could appear when a level started.
 
 Press **Ctrl + H** to switch between original and 4× textures. **Ctrl + O** opens graphics settings.
 
