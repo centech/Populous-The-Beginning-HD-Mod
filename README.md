@@ -8,7 +8,7 @@ Play the Steam version with 4× textures, new lighting, shadows, animated water 
 2. Choose your **Populous 3** folder. Click **Install** to download the texture pack (about 2 GB).
 3. Start **D3DPopTB.exe** from the game folder.
 
-If you already have the mod, choose **Update** to reuse your texture pack. Version 1.1.2 fixes a black screen that could appear when a level started.
+If you already have the mod, choose **Update** to reuse your texture pack.
 
 Press **Ctrl + H** to switch between original and 4× textures. **Ctrl + O** opens graphics settings.
 
@@ -20,7 +20,9 @@ Install the same version on every PC. Open **Multiplayer → Winsock TCP/IP** an
 
 Once everyone has joined, the host picks a map in **Level List**. The number in parentheses is the player limit. Bots fill spare slots, so two friends on **Two on Two (4)** get two bots.
 
-On a map with spare slots, the host can check **Humans vs Bots** at the top right of the lobby to put all human players on one team. Clear it for a free-for-all.
+At the top right of the lobby, the host chooses **Light**, **Medium** (default) or **Hard** for all bots. Check **Humans vs Bots** to team up, or leave it clear for a free-for-all.
+
+Bot shamans join raids and defend their villages. They use mana and follow the lobby’s spell restrictions.
 
 On islands, enable **Boat House** under **Restrictions** so bots can cross the water.
 
